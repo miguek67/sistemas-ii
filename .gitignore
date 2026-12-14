@@ -1,0 +1,15 @@
+# Dependencies & build
+node_modules/
+dist/
+.vite/
+*.local
+
+# Editor & OS
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Course PDFs (excluded from public repo)
+pdfs/
+
